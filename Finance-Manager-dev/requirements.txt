@@ -1,0 +1,21 @@
+# Core Django & DB
+Django>=3.2,<5.0
+psycopg2-binary            # PostgreSQL driver
+
+# Celery & Redis (for background task scheduling)
+celery>=5.2
+redis>=4.5
+
+# Email development (optional but useful for testing)
+python-dotenv              # For .env config
+django-environ             # Alternative to dotenv
+
+# Frontend (optional)
+django-crispy-forms        # For cleaner forms in UI
+crispy-bootstrap5          # Bootstrap 5 support
+
+# File uploads (already handled by Django, but you can add image support)
+Pillow                     # For handling images (if needed)
+
+# Dev & Debug Tools (optional but helpful)
+django-debug-toolbar       # For dev debugging
